@@ -1,0 +1,1 @@
+Goal: Detail the integration and benefits of protecting EDB with Kasten using a Kanister blueprint; make it compelling for a technical decision maker.
