@@ -1,3 +1,3 @@
 Content coordination:
 
-- Kanister and EDB
+- [[Kanister and EDB]]
