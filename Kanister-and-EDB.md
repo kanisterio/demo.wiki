@@ -1,5 +1,6 @@
 Goal: Detail the integration and benefits of protecting EDB with Kasten using a Kanister blueprint; make it compelling for a technical decision maker.
 ---
+
 # Introduction and Overview
 
 As more Kubernetes workloads progress to persistent storage on the cluster, the 35-year-old, open-source [PostgresSQL](https://postgresql.org/) database project has become a popular, reliable, and flexible solution for developers. The project’s extensibility has reached to embrace exotic AI training model vector storage and practical lifecycle management via Kubernetes Operators. In the cloud native era, the traditional separation of database and developer teams no longer holds, making it ideal to host the database and application together for management efficiencies with Kubernetes. 
