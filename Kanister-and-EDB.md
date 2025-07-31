@@ -10,7 +10,7 @@ Databases hold the most valuable transactions and information for an application
 
  
 
-Cloud Native PostgreSQL Benefits 
+# Cloud Native PostgreSQL Benefits 
 
  
 
@@ -22,7 +22,7 @@ Recovery Point Objectives (RPO) business outcome metrics are often constrained t
 
  
 
-Cloud Native Backup and Recovery Benefits 
+# Cloud Native Backup and Recovery Benefits 
 
  
 
@@ -33,7 +33,7 @@ Kanister is a cloud native orchestration framework that provides application con
 Contrast a few cloud native commands and YAML configuration manifests to traditional backups efforts, which are tied to each vendor’s storage and hypervisor or cloud, often separated for database and application. These separate concerns must be coordinated, use separate tooling to provide infrastructure snapshots or system backups, and for databases, can add logical tooling, whose artifacts must be exported. This is the traditional data management and orchestration problem. In the cloud native era, application consistent backup and recovery eclipses the traditional constraints, builds on the Kubernetes infrastructure and operational advantages, and provides application RPO by combining all available methods into one operational concern: the Kanister blueprint which uses the EnterpriseDB operator. 
 
  
-Configuring EDB and Kanister Blueprint
+# Configuring EDB and Kanister Blueprint
 
 The following is adapted from the [EDB documentation](https://www.enterprisedb.com/docs/partner_docs/KastenbyVeeam/04-ConfiguringVeeamKasten), please consult it for prerequisites for your Kubernetes cluster:
 
@@ -265,11 +265,11 @@ kubectl create -f edb-hooks.yaml
 
 9. Create a Veeam Kasten backup policy with EDB hooks or trigger Kanister manually, see the [EDB Documentation](https://www.enterprisedb.com/docs/partner_docs/KastenbyVeeam/04-ConfiguringVeeamKasten/#create-a-backup-policy-with-the-edb-hooks) for more detail.
  
-Conclusion (Calls to Action) 
+# Conclusion 
 
  
 
-The combination of EDB’s PostgreSQL database operator and Kanister’s blueprint proves that cloud native database operations can be simple and application consistent. 
+The combination of EDB’s PostgreSQL database operator and Kanister’s blueprint proves that cloud native database operations can be simple and application consistent. Veeam Kasten completes the experience by providing the easiest environment to schedule policy based data management of your EDB database with the EDB Kanister blueprint.
 
  
 
