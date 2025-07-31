@@ -272,13 +272,13 @@ kubectl create -f edb-hooks.yaml
 
 The combination of EDB’s PostgreSQL database operator and Kanister’s blueprint proves that cloud native database operations can be simple and application consistent. Veeam Kasten completes the experience by providing the easiest environment to schedule policy based data management of your EDB database with the EDB Kanister blueprint.
 
- 
+This simple example of getting started is the starting point for defining everything your application, data, and business needs for application consistent data management and disaster recovery.
 
 Are you ready to try application consistent backups? 
 
  
 
-Begin with installing EnterpriseDB’s PostgreSQL operator with a Kasten blueprint. For a full enterprise data management experience, try [Veeam Kasten with EDB blueprints](https://veeamkasten.dev/edb-and-kasten). 
+Begin with installing EnterpriseDB’s PostgreSQL operator with a Kasten blueprint. For a full enterprise data management experience with a GUI that provides automated, policy driven backup and disaster recovery and much more, try [Veeam Kasten with EDB blueprints](https://veeamkasten.dev/edb-and-kasten). 
 
  
 
