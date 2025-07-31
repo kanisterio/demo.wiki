@@ -27,7 +27,7 @@ Recovery Point Objectives (RPO) business outcome metrics are often constrained t
 
  
 
-Kanister is a cloud native orchestration framework that provides application consistent backup and recovery. Kanister Blueprints are configured to produce or ingest backup artifacts for a specific database. They can be made as simple or as complex as the application needs to coordinate application, infrastructure, and database operations to quiesce state, produce other stateful artifacts, and export them to an off-cluster repository. 
+Kanister is a cloud native orchestration framework that provides application consistent backup and recovery. Kanister Blueprints are configured to produce or ingest backup artifacts for a specific database. They can be made as simple or as complex as the application needs to coordinate application, infrastructure, and database operations to quiesce state, produce other stateful artifacts, and export them to an off-cluster repository. Traditional infrastructure backups often fail to capture data at rest because they cannot address the application needs, which is why application consistent backups are a superset of existing and traditional techniques combined with Kubernetes, application, and database facilities.
 
  
 
@@ -272,7 +272,7 @@ kubectl create -f edb-hooks.yaml
 
 The combination of EDB’s PostgreSQL database operator and Kanister’s blueprint proves that cloud native database operations can be simple and application consistent. Veeam Kasten completes the experience by providing the easiest environment to schedule policy based data management of your EDB database with the EDB Kanister blueprint.
 
-This simple example of getting started is the starting point for defining everything your application, data, and business needs for application consistent data management and disaster recovery.
+This simple starting point can grow to define everything your application, data, and business needs for application consistent data management and disaster recovery.
 
 Are you ready to try application consistent backups? 
 
