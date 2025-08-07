@@ -265,7 +265,13 @@ kubectl create -f edb-hooks.yaml
 ```
 
 9. Create a Veeam Kasten backup policy with EDB hooks or trigger Kanister manually, see the [EDB Documentation](https://www.enterprisedb.com/docs/partner_docs/KastenbyVeeam/04-ConfiguringVeeamKasten/#create-a-backup-policy-with-the-edb-hooks) for more detail.
- 
+
+# Understanding the Kanister EDB Blueprint
+
+The `edb-hooks.yaml` Kanister EDB blueprint in step six, above, is very simple. The actions stanza contains two actions: `backupPrehook` and `backupPosthook.` Each calls the [Kanister function `KubeTask`](https://docs.kanister.io/functions.html#kubetask), which executes a container runtime environment: `image: ghcr.io/kanisterio/kanister-kubectl-1.18:0.91.0`. The container runs a Bash script which iterates over the EDB namespace pods with a selector of `selector='kasten-enterprisedb.io/hasHooks=true'` and calls the EDB pre- or post-backup command to trigger database freeze or unfreeze, respectively. The result of the command is evaluated and an error message is conditionally displayed.
+
+The benefits of running this simple Kanister blueprint is that it sets up further customization and orchestration across other Kubernetes object if needed to complete an application consistent backup.
+
 # Conclusion 
 
  
